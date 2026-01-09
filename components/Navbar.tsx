@@ -38,7 +38,7 @@ const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
           ))}
         </div>
 
-        <a href="https://wa.me/244973967181" className="button  bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-full text-sm font-semibold transition-all hover:scale-105 active:scale-95 shadow-[0_0_15px_rgba(168,85,247,0.4)]">
+        <a href="https://wa.me/244973967181" target="_blank" rel="noopener noreferrer" className="button  bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-full text-sm font-semibold transition-all hover:scale-105 active:scale-95 shadow-[0_0_15px_rgba(168,85,247,0.4)]">
           Vamos Conversar
         </a>
       </div>

@@ -6,9 +6,10 @@ const projects = [
   {
     title: "Sistema de Gestão de Igrejas (SaaS)",
     description: "Plataforma completa para gestão de células, membros, presença e finanças. Foco em controle descentralizado.",
-    tech: ["Django", "Flet", "PostgreSQL", "SaaS"],
+    tech: ["Nextjs", "Supabase", "PostgreSQL", "SaaS"],
     icon: Church,
-    image: "https://images.unsplash.com/photo-1438232992991-995b7058bbb3?auto=format&fit=crop&q=80&w=600",
+    image: "/images/tronus01.png",
+    link: "https://tronus.life",
   },
   {
     title: "Gestão Empresarial Local",
@@ -47,7 +48,7 @@ const Projects: React.FC = () => {
             <div className="relative aspect-video overflow-hidden bg-zinc-800">
               <img src={project.image} alt={project.title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-60" />
               <div className="absolute inset-0 flex items-center justify-center">
-                 <project.icon size={48} className="text-purple-500 group-hover:scale-125 transition-transform" />
+                <project.icon size={48} className="text-purple-500 group-hover:scale-125 transition-transform" />
               </div>
             </div>
             <div className="p-6">
@@ -62,6 +63,16 @@ const Projects: React.FC = () => {
               <p className="text-zinc-400 text-sm leading-relaxed mb-4">
                 {project.description}
               </p>
+              {project.link && (
+                <a
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-purple-400 hover:text-purple-300 font-semibold text-sm transition-colors"
+                >
+                  Visitar Site <ExternalLink size={16} />
+                </a>
+              )}
             </div>
           </div>
         ))}

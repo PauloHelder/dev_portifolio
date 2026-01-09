@@ -19,7 +19,7 @@ const Contact: React.FC = () => {
               </div>
               <div>
                 <p className="text-xs font-bold text-zinc-500 uppercase tracking-widest">Email</p>
-                <p className="text-lg font-medium">paulohelder@email.com</p>
+                <p className="text-lg font-medium">pphelder@gmail.com</p>
               </div>
             </div>
             <div className="flex items-center gap-4 group">
@@ -28,7 +28,7 @@ const Contact: React.FC = () => {
               </div>
               <div>
                 <p className="text-xs font-bold text-zinc-500 uppercase tracking-widest">Telefone / WhatsApp</p>
-                <p className="text-lg font-medium">+244 938 381 478</p>
+                <p className="text-lg font-medium">+244 923 816 385</p>
               </div>
             </div>
           </div>
